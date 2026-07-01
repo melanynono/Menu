@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Melany Nono | Portfolio Creativo</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Decoraciones flotantes -->
+    <div class="decorations">
+        <div class="decoration circle-1"></div>
+        <div class="decoration circle-2"></div>
+        <div class="decoration circle-3"></div>
+        <div class="decoration star">⭐</div>
+    </div>
+
+    <!-- Canvas para partículas animadas -->
+    <canvas id="particles"></canvas>
+
+    <div class="container">
+        <!-- Header colorido -->
+        <header class="neon-header">
+            <div class="author-tag">
+                <i class="fas fa-user-circle"></i>
+                Melany Nono
+            </div>
+            
+            <div class="avatar-neon">
+                <div class="avatar-circle">
+                    <img src="avatar.png" alt="Melany Nono" class="avatar-img">
+                </div>
+            </div>
+            
+            <h1 class="name-glitch">
+                <span class="name-word"><span class="name-text">MELANY</span></span>
+                <span class="name-word"><span class="name-text">NONO</span></span>
+            </h1>
+            
+            <p class="nickname-neon">@DevMelany</p>
+            
+            <div class="badges-neon">
+                <span class="badge-neon">
+                    <i class="fas fa-graduation-cap"></i> Estudiante
+                </span>
+                <span class="badge-neon">
+                    <i class="fas fa-code"></i> JS Developer
+                </span>
+                <span class="badge-neon">
+                    <i class="fas fa-gamepad"></i> Game Dev
+                </span>
+            </div>
+        </header>
+
+        <!-- Información del Curso -->
+        <section class="course-neon">
+            <h2><i class="fas fa-laptop-code"></i> Curso de Programación JavaScript</h2>
+            <p>
+                Bienvenido a mi portafolio de proyectos desarrollados durante el curso de Programación JavaScript. 
+                Aquí encontrarás una colección de aplicaciones interactivas que demuestran mis habilidades en 
+                desarrollo web frontend, manipulación del DOM, lógica de programación y diseño de interfaces de usuario. 
+                Cada proyecto representa un desafío único y una oportunidad de aprendizaje en el mundo del desarrollo web.
+            </p>
+        </section>
+
+        <!-- Proyectos -->
+        <section class="projects-section">
+            <h2 class="projects-title">
+                <i class="fas fa-gamepad"></i>
+                MIS PROYECTOS
+            </h2>
+
+            <div class="projects-grid-neon">
+                <!-- Proyecto 1: Juego de Limones -->
+                <article class="project-card-neon">
+                    <div class="project-icon-neon">
+                        <img src="limon.png" alt="Juego de Limones" class="project-img">
+                    </div>
+                    
+                    <h3>Juego de Limones</h3>
+                    
+                    <div class="tech-badges">
+                        <span class="tech-badge">JavaScript</span>
+                        <span class="tech-badge">HTML5</span>
+                        <span class="tech-badge">CSS3</span>
+                    </div>
+                    
+                    <p>
+                        Un juego interactivo y divertido donde los jugadores deben recolectar limones. 
+                        Desarrollado con JavaScript puro, demuestra habilidades en manejo de eventos, 
+                        animaciones y lógica de juego. Incluye sistema de puntuación y efectos visuales dinámicos.
+                    </p>
+                    
+                    <a href="https://juego-limones-flax-eight.vercel.app/" target="_blank" class="btn-neon">
+                        <span>Jugar Ahora</span>
+                        <i class="fas fa-play-circle"></i>
+                    </a>
+                </article>
+
+                <!-- Proyecto 2: Juego Cazando -->
+                <article class="project-card-neon">
+                    <div class="project-icon-neon">
+                        <img src="gato.png" alt="Juego Cazando" class="project-img">
+                    </div>
+                    
+                    <h3>Juego Cazando</h3>
+                    
+                    <div class="tech-badges">
+                        <span class="tech-badge">JavaScript</span>
+                        <span class="tech-badge">HTML5</span>
+                        <span class="tech-badge">CSS3</span>
+                    </div>
+                    
+                    <p>
+                        Un emocionante juego de reflejos y precisión donde debes cazar objetivos en movimiento 
+                        para obtener la máxima puntuación. Incluye sistema de puntuación, temporizador y efectos 
+                        visuales dinámicos. Perfecto para entrenar tus reflejos.
+                    </p>
+                    
+                    <a href="https://juego-cazando-brown.vercel.app/" target="_blank" class="btn-neon">
+                        <span>Jugar Ahora</span>
+                        <i class="fas fa-play-circle"></i>
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer-neon">
+            <p><strong>&copy; 2026 Melany Nono</strong> - Todos los derechos reservados</p>
+            <p>Desarrollado con <i class="fas fa-heart" style="color: #ff006e;"></i> y JavaScript</p>
+            <p style="font-size: 1em; margin-top: 15px; opacity: 0.85;">
+                <i class="fas fa-envelope"></i> Disponible para colaboraciones y proyectos
+            </p>
+            
+            <div class="social-neon">
+                <a href="#" class="social-icon" title="GitHub" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="#" class="social-icon" title="LinkedIn" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="#" class="social-icon" title="Twitter" aria-label="Twitter">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="social-icon" title="Email" aria-label="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+        </footer>
+    </div>
+
+    <script src="particles.js"></script>
+</body>
+</html>
